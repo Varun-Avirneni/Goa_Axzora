@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Axzora Alcohol – Explore premium beverages.">
+  <title>Alcohol | Axzora</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="/assets/favicon.ico">
+</head>
+<body>
+  <div class="bubbles-bg">
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <header class="header">
+    <a href="index.html" class="logo">Axzora</a>
+    <nav class="nav">
+      <a href="jobs.html">Jobs</a>
+      <a href="events.html">Events</a>
+      <a href="parties.html">Parties</a>
+      <a href="hotels.html">Hotels</a>
+      <a href="alcohol.html" class="alcohol-link">Alcohol</a>
+    </nav>
+  </header>
+  <main class="content alcohol-page">
+    <!-- Centered, styled Alcohol heading with cheers symbol -->
+    <div class="alcohol-heading">
+      <h1><span class="alcohol-title">Alcohol</span> <span class="cheers-icon" aria-label="Cheers">🍻</span></h1>
+    </div>
+    <div id="alcohol-list" class="card-list"></div>
+  </main>
+  <div id="modal" class="modal" aria-modal="true" role="dialog" tabindex="-1">
+    <div class="modal-content">
+      <h2>Are you above 21?</h2>
+      <div class="modal-actions">
+        <button id="modal-yes">Yes</button>
+        <button id="modal-no">No</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+  <script>window.pageType = 'alcohol';</script>
+</body>
+</html>
